@@ -1,6 +1,6 @@
 # TryHackMe CTF Log
 
-A curated collection of my favorite TryHackMe rooms, focusing on methodology, walkthroughs, and custom helper scripts. *(I've earned 78+ badges out of 140 on TryHackMe; this repo highlights the rooms I enjoyed the most rather than every completed room. No raw flags are posted here.)*
+A curated collection of my favorite TryHackMe rooms, focusing on methodology, walkthroughs, and custom helper scripts. *(This repo highlights the rooms I enjoyed the most rather than every completed room. No raw flags are posted here.)*
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-CicadasKoan%20%7C%20Top%201%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/CicadasKoan)
 ![League](https://img.shields.io/badge/Highest%20League-Diamond-00D4FF?style=for-the-badge)
